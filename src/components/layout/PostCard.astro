@@ -256,8 +256,19 @@ const descriptionText = description || remarkPluginFrontmatter.excerpt || "";
     width: calc(100% - 52px - 12px) !important;
   }
 
+  /* 无封面时右边那个绿色箭头按钮：桌面端隐藏，省得卡边一片空白 */
   :global(.list-mode) .post-card-enter-btn {
     display: flex !important;
+  }
+
+  @media (min-width: 768px) {
+    :global(.list-mode) .no-cover .post-card-enter-btn {
+      display: none !important;
+    }
+
+    :global(.list-mode) .no-cover .post-card-content {
+      width: 100% !important;
+    }
   }
 
   /* 移动端列表模式 - 隐藏tags，只在有空间时显示 */

@@ -3,7 +3,7 @@ title: 'AI 是怎么动手干活的？从 Function Call 到 MCP 全链路拆解'
 published: 2026-11-19
 tags: [Agent, Function Call, MCP]
 category: AI 工程
-image: ../../assets/images/music-cover.avif
+image: ""
 draft: false
 ---
 
@@ -369,7 +369,7 @@ CLI 是先锋，MCP 是正规军。现在很多 MCP Server 内部就是在调 CL
 
 下面这张图是一次完整干活的过程——从你开口说话，到事情真的被做完：
 
-![AI 干活全流程](/images/ai-agent-flow.png)
+![AI 干活全流程](images/AI是怎么动手干活的/AI干活全流程.png)
 
 另外两个角色不在主线上，但随时参与：
 

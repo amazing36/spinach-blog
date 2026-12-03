@@ -34,6 +34,9 @@ yarn.lock
 # docs
 Firefly-docs/
 
+# 写作草稿区（Obsidian 里写，发布脚本搬到 src/content/posts/）
+写作/
+
 cache/
 package/
 .obsidian/
