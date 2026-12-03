@@ -1,8 +1,11 @@
 ---
 title: DSH受害者出现了
 published: 2026-11-20
-tags: [DSH, 踩坑, Agent]
-category: AI 工程
+tags:
+  - DSH
+  - 踩坑
+  - Agent
+category: 工程笔记
 image: ""
 description: 让 DSH 自己去改插件，然后我去上班了。下班回来它还在跑：4616 步、3617 次同一种扫描动作、连续 9 个小时，把我的 token 额度烧掉了 85%。
 draft: false

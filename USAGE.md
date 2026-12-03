@@ -153,7 +153,7 @@ tags:
 export const profileConfig: ProfileConfig = {
     avatar: "assets/images/avatar.avif",  // 头像路径（src 目录下）
     name: "菠菜",
-    bio: "Java 工程师 / AI 探索者",
+    bio: "Java  / AI 探索者",
     links: [
         {
             name: "GitHub",

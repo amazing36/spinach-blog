@@ -12,7 +12,7 @@ export const profileConfig: ProfileConfig = {
 	name: "乐悠宇",
 
 	// 个人签名
-	bio: "Java 工程师 / AI 探索者",
+	bio: "日拱一卒，功不唐捐。",
 
 	// 链接配置
 	// 已经预装的图标集：fa7-brands，fa7-regular，fa7-solid，material-symbols，simple-icons

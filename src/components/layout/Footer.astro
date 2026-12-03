@@ -1,10 +1,8 @@
 ---
 import fs from "node:fs";
 import path from "node:path";
-import { footerConfig, profileConfig } from "@/config";
+import { footerConfig } from "@/config";
 import { url } from "@/utils/url-utils";
-
-const currentYear = new Date().getFullYear();
 
 // 读取FooterConfig.html文件内容
 let customFooterHtml = "";
@@ -39,8 +37,6 @@ if (footerConfig.enable) {
       {customFooterHtml && <div set:html={customFooterHtml} />}
     </div>
     <div class="m-0.5">
-      &copy; <span id="copyright-year">{currentYear}</span>
-      {profileConfig.name}. All Rights Reserved. /
       <a
         class="transition link text-(--primary) font-medium"
         target="_blank"

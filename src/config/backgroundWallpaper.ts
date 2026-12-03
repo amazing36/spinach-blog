@@ -72,9 +72,8 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 			titleSize: "3.8rem",
 			// 主页横幅副标题
 			subtitle: [
-				"Java 工程师，正在看 AI 怎么干活",
-				"把踩过的坑写下来",
-				"先把东西跑起来，再谈优雅",
+				"日拱一卒，功不唐捐",
+				"什么是优雅？",
 			],
 			// 主页横幅副标题字体大小
 			subtitleSize: "1.5rem",
@@ -94,10 +93,10 @@ export const backgroundWallpaper: BackgroundWallpaperConfig = {
 		// 图片来源
 		credit: {
 			enable: {
-				// 桌面端显示横幅图片来源文本
-				desktop: true,
+				// 桌面端显示横幅图片来源文本（关闭：原画师主页已失效，挂着反而误导）
+				desktop: false,
 				// 移动端显示横幅图片来源文本
-				mobile: true,
+				mobile: false,
 			},
 			text: {
 				// 桌面端要显示的来源文本

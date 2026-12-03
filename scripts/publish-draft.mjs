@@ -32,6 +32,11 @@ const IMG_ROOT = path.join(POSTS_DIR, "images")
 const IMG_SEARCH_DIRS = [DRAFT_DIR, path.join(DRAFT_DIR, "attachments"), path.join(DRAFT_DIR, "images")]
 const IMG_EXT = /\.(png|jpe?g|gif|webp|avif|svg|bmp)$/i
 
+// 图片文件名里的空格会让 markdown 链接失效（需要 %20），统一换成短横线
+function safeName(file) {
+  return path.basename(file).replace(/\s+/g, "-")
+}
+
 const args = process.argv.slice(2)
 const dry = args.includes("--dry")
 const all = args.includes("--all")
@@ -102,16 +107,16 @@ function processOne(draft) {
     const ref = inner.split("|")[0].trim() // 去掉 |宽度 之类
     const src = resolveImage(ref, draft.file)
     if (!src || !IMG_EXT.test(src)) return m
-    usedImages.push({ src, name: path.basename(src) })
-    return `![](images/${draft.name}/${path.basename(src)})`
+    usedImages.push({ src, name: safeName(src) })
+    return `![](images/${draft.name}/${safeName(src)})`
   })
 
   // 2. 标准 markdown 图片
   body = body.replace(/(!\[[^\]]*\]\()([^)\s]+)((?:\s+"[^"]*")?\))/g, (m, pre, ref, post) => {
     const src = resolveImage(ref, draft.file)
     if (!src || !IMG_EXT.test(src)) return m
-    usedImages.push({ src, name: path.basename(src) })
-    return `${pre}images/${draft.name}/${path.basename(src)}${post}`
+    usedImages.push({ src, name: safeName(src) })
+    return `${pre}images/${draft.name}/${safeName(src)}${post}`
   })
 
   // 3. 占位图（图还没画/还没截）

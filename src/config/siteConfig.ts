@@ -10,14 +10,14 @@ export const siteConfig: SiteConfig = {
 	title: "乐悠宇的博客",
 
 	// 站点副标题
-	subtitle: "Java 工程师的 AI 探索之路",
+	subtitle: "日拱一卒，功不唐捐。",
 
 	// 站点 URL
 	site_url: "https://amazing36.github.io",
 
 	// 站点描述
 	description:
-		"Java 工程师的 AI 探索之路 — 记录技术思考、项目实践与生活随笔",
+		"记录技术思考、项目实践与生活随笔",
 
 	// 站点关键词
 	keywords: [

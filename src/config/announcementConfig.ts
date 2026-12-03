@@ -5,7 +5,7 @@ export const announcementConfig: AnnouncementConfig = {
 	title: "欢迎",
 
 	// 公告内容
-	content: "这里是乐悠宇的自留地，记录 Java 工程师的 AI 探索之路。文章持续更新中。",
+	content: "一起成长、一起进步，在AI时代找寻出路！",
 
 	// 是否允许用户关闭公告
 	closable: true,
